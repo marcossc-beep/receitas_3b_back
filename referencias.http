@@ -8,6 +8,20 @@ POST http://localhost:3000/usuarios
 Content-Type: application/json
 
 {
-    "nome": "Marcos",
+    "nome": "GAIRO",
     "senha": "12345"
 }
+
+###
+
+PUT http://localhost:3000/usuarios/2
+Content-Type: application/json
+
+{
+    "nome": "MARCOS",
+    "senha": "12345"
+}
+
+###
+
+DELETE http://localhost:3000/usuarios/2
