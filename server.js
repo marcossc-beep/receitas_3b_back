@@ -13,7 +13,8 @@ const sql = new Pool({
 const servidor = Fastify();
 
 servidor.register(cors, {
-    origin: '*'
+    origin: '*',
+    methods: ['PUT', 'POST', 'DELETE', 'GET']
 });
 
 servidor.post('/login', async (request, reply) => {
